@@ -78,4 +78,4 @@ Requirements review before sign-off, a requirements traceability matrix (RTM), c
 
 I designed and directed this project and built it with Claude (Anthropic's AI assistant) as a coding partner. The labelled datasets, the held-out evaluation and the accuracy figures above come from the tests in this repository and can be reproduced with `npm test`.
 
-Harigovind B Nair · [LinkedIn](https://www.linkedin.com/in/harigovind-b-nair-7b99b0373)
+Harigovind B Nair · [LinkedIn](https://www.linkedin.com/in/harigovind-balan-nair-7b99b0373)
