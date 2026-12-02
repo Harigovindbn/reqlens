@@ -1,0 +1,175 @@
+{
+  "issues": {
+    "REQ-001": [],
+    "REQ-002": [
+      "MULTIPLE"
+    ],
+    "REQ-003": [
+      "VAGUE",
+      "WEAK_MODAL",
+      "NO_MEASURE"
+    ],
+    "REQ-004": [
+      "VAGUE",
+      "NO_MEASURE"
+    ],
+    "REQ-005": [],
+    "REQ-006": [],
+    "REQ-007": [
+      "PASSIVE",
+      "NO_MEASURE"
+    ],
+    "REQ-008": [],
+    "REQ-009": [],
+    "REQ-010": [],
+    "REQ-011": [
+      "TBD"
+    ],
+    "REQ-012": [
+      "MULTIPLE"
+    ],
+    "REQ-013": [],
+    "REQ-014": [
+      "VAGUE",
+      "OPEN_ENDED"
+    ],
+    "REQ-015": [],
+    "REQ-016": [
+      "ESCAPE"
+    ],
+    "REQ-017": [],
+    "REQ-018": [
+      "VAGUE",
+      "NO_MEASURE"
+    ],
+    "REQ-019": [],
+    "REQ-020": [],
+    "REQ-021": [],
+    "REQ-022": [],
+    "REQ-023": [],
+    "REQ-024": [
+      "PASSIVE",
+      "VAGUE"
+    ],
+    "REQ-025": [
+      "DESIGN"
+    ],
+    "REQ-026": [
+      "UNIVERSAL"
+    ],
+    "REQ-027": [],
+    "REQ-028": [
+      "WEAK_MODAL"
+    ],
+    "REQ-029": [],
+    "REQ-030": [
+      "MULTIPLE",
+      "TOO_LONG"
+    ],
+    "REQ-031": [],
+    "REQ-032": [],
+    "REQ-033": [],
+    "REQ-034": [
+      "VAGUE"
+    ],
+    "REQ-035": [],
+    "REQ-036": [
+      "MULTIPLE"
+    ],
+    "REQ-037": [
+      "WEAK_MODAL"
+    ],
+    "REQ-038": [],
+    "REQ-039": [],
+    "REQ-040": [
+      "MULTIPLE"
+    ],
+    "REQ-041": [
+      "PASSIVE",
+      "ESCAPE"
+    ],
+    "REQ-042": [],
+    "US-001": [],
+    "US-002": [],
+    "US-003": [
+      "VAGUE"
+    ],
+    "US-004": [],
+    "US-005": [],
+    "US-006": [],
+    "US-007": [
+      "STORY_FORMAT"
+    ],
+    "US-008": [
+      "NO_AC"
+    ],
+    "US-009": [],
+    "US-010": [],
+    "US-011": [
+      "NO_AC"
+    ],
+    "US-012": [],
+    "US-013": [],
+    "US-014": [],
+    "US-015": [],
+    "US-016": [
+      "NO_AC"
+    ],
+    "US-017": [
+      "STORY_FORMAT"
+    ],
+    "US-018": [],
+    "US-019": [],
+    "US-020": []
+  },
+  "conflicts": [
+    [
+      "REQ-005",
+      "REQ-006"
+    ],
+    [
+      "REQ-020",
+      "REQ-021"
+    ]
+  ],
+  "duplicates": [
+    [
+      "REQ-022",
+      "REQ-023"
+    ]
+  ],
+  "untested": [
+    "REQ-003",
+    "REQ-007",
+    "REQ-010",
+    "REQ-011",
+    "REQ-016",
+    "REQ-018",
+    "REQ-021",
+    "REQ-025",
+    "REQ-026",
+    "REQ-033",
+    "REQ-038",
+    "REQ-042"
+  ],
+  "orphan_stories": [
+    "US-018"
+  ],
+  "orphan_tests": [
+    "TC-028",
+    "TC-029",
+    "TC-030"
+  ],
+  "broken_links": [
+    [
+      "TC-028",
+      "REQ-099"
+    ]
+  ],
+  "expected_suggestions": [
+    [
+      "REQ-010",
+      "TC-029"
+    ]
+  ]
+}

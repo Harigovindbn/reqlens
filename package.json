@@ -1,0 +1,11 @@
+{
+  "name": "reqlens",
+  "version": "1.0.0",
+  "description": "Requirements quality and traceability checker for business analysts, in the browser",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve -l 8080 ."
+  },
+  "license": "MIT"
+}

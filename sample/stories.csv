@@ -1,0 +1,21 @@
+Issue key,Summary,Acceptance Criteria,Linked requirements
+US-001,"As an applicant, I want to apply for a personal loan online, so that I don't need to visit a branch.","Given I am logged in, when I complete all required fields and submit, then I receive an application reference number.",REQ-001
+US-002,"As an applicant, I want to see my monthly instalment before I submit, so that I know what I can afford.","Given I enter amount and tenure, when I review my application, then the monthly instalment is shown.","REQ-002, REQ-019"
+US-003,"As an applicant, I want to know quickly whether I am eligible, so that I don't waste time on a full application.","Given I enter income and employer, when I request an eligibility check, then I see eligible or not eligible.","REQ-005, REQ-006"
+US-004,"As an applicant, I want to upload my salary certificate and bank statements, so that the bank can verify my income.","Given a PDF under 10 MB, when I upload it, then it appears in my document list.","REQ-015, REQ-008, REQ-014"
+US-005,"As an applicant, I want to verify my identity with my Emirates ID, so that my application is trusted.","Given a valid Emirates ID, when I submit it, then the identity service confirms it.","REQ-009, REQ-033"
+US-006,"As a loan officer, I want to approve or reject applications with a comment, so that every decision is recorded.","Given an application in review, when I approve or reject it, then a comment is mandatory and saved.","REQ-012, REQ-029"
+US-007,"As an applicant, I want SMS and email updates when my application status changes.","Given my status changes, when the change is saved, then I receive an SMS and an email.","REQ-013, REQ-024"
+US-008,"As an applicant, I want to save a draft and come back later, so that I can collect my documents first.",,"REQ-022, REQ-023"
+US-009,"As a risk analyst, I want applications above the debt burden limit rejected automatically, so that we follow the central bank rule.","Given a debt burden ratio above the limit, when the application is assessed, then it is rejected with the reason.","REQ-020, REQ-021"
+US-010,"As an applicant, I want to download my offer letter, so that I can sign it.","Given an approved application, when I open it, then I can download the offer letter as a PDF.","REQ-027, REQ-028"
+US-011,"As an operations manager, I want a dashboard of daily applications, so that I can plan staffing.",,"REQ-034, REQ-040"
+US-012,"As an applicant, I want reminders about missing documents, so that my application is not delayed.","Given a document is missing for 3 days, when the daily job runs, then I receive a reminder.",REQ-035
+US-013,"As a compliance officer, I want every status change logged, so that we pass audits.","Given any status change, when it is saved, then the log records user, time, old and new status.",REQ-029
+US-014,"As a product manager, I want to change interest rates without a release, so that we can respond to the market.","Given I have the product role, when I update a rate, then new applications use it immediately.",REQ-039
+US-015,"As a fraud analyst, I want high-risk applications held for review, so that we do not approve fraud.","Given a fraud score above 700, when the application is assessed, then it is routed to manual review.","REQ-041, REQ-042"
+US-016,"As an applicant, I want to know why I was rejected, so that I can improve my next application.",,REQ-037
+US-017,Pre-fill employer details from previous applications.,"Given a returning applicant, when they start a new application, then the employer name is pre-filled.",REQ-016
+US-018,"As a marketing manager, I want a promotional banner on the application form, so that we can cross-sell credit cards.","Given the form is open, when it loads, then the current promotion banner is shown.",
+US-019,"As an applicant who uses a screen reader, I want the portal to work with assistive technology, so that I can apply independently.","Given a screen reader, when I complete the form, then every field and error is announced.",REQ-032
+US-020,"As an operations manager, I want the loan account created in core banking automatically, so that funds are disbursed without re-keying.","Given an approved and signed offer, when the officer confirms, then the account is created and funded.",REQ-030

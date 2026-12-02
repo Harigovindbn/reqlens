@@ -1,0 +1,85 @@
+{
+  "issues": {
+    "RET-001": [],
+    "RET-002": [
+      "VAGUE",
+      "WEAK_MODAL",
+      "NO_MEASURE"
+    ],
+    "RET-003": [
+      "PASSIVE"
+    ],
+    "RET-004": [],
+    "RET-005": [],
+    "RET-006": [
+      "MULTIPLE"
+    ],
+    "RET-007": [
+      "OPEN_ENDED"
+    ],
+    "RET-008": [
+      "TBD"
+    ],
+    "RET-009": [
+      "WEAK_MODAL"
+    ],
+    "RET-010": [],
+    "RET-011": [
+      "VAGUE",
+      "NO_MEASURE"
+    ],
+    "RET-012": [],
+    "RET-013": [
+      "ESCAPE"
+    ],
+    "RET-014": [
+      "MULTIPLE"
+    ],
+    "RET-015": [
+      "DESIGN"
+    ],
+    "RET-016": [
+      "PASSIVE",
+      "VAGUE",
+      "NO_MEASURE"
+    ],
+    "RET-017": [],
+    "RET-018": [],
+    "RET-019": [
+      "MULTIPLE"
+    ],
+    "RET-020": [],
+    "RET-021": [
+      "VAGUE",
+      "PASSIVE"
+    ],
+    "RET-022": [
+      "VAGUE",
+      "NO_MEASURE"
+    ],
+    "RET-023": [],
+    "RET-024": [
+      "UNIVERSAL"
+    ],
+    "RET-025": [],
+    "RET-026": [
+      "WEAK_MODAL",
+      "ESCAPE",
+      "VAGUE"
+    ],
+    "RET-027": [],
+    "RET-028": [],
+    "RET-029": [],
+    "RET-030": [
+      "PASSIVE",
+      "VAGUE"
+    ]
+  },
+  "conflicts": [
+    [
+      "RET-004",
+      "RET-005"
+    ]
+  ],
+  "duplicates": []
+}

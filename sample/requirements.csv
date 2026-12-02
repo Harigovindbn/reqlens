@@ -1,0 +1,43 @@
+ID,Requirement,Type,Priority,Owner
+REQ-001,"The system shall allow an applicant to submit a personal loan application online with amount, tenure, monthly income and employer name.",Functional,Must,Retail Lending
+REQ-002,The system shall calculate the monthly instalment using the reducing-balance method and display it before submission.,Functional,Must,Retail Lending
+REQ-003,The application form should be easy to use.,Non-functional,Should,Digital Channels
+REQ-004,The portal shall respond quickly to user actions.,Non-functional,Should,Digital Channels
+REQ-005,The portal shall return the eligibility result within 3 seconds for 95% of requests at 500 concurrent users.,Non-functional,Must,Digital Channels
+REQ-006,The portal shall return the eligibility result within 10 seconds for 95% of requests.,Non-functional,Should,Risk
+REQ-007,Uploaded documents shall be encrypted.,Non-functional,Must,Information Security
+REQ-008,The system shall store uploaded documents encrypted with AES-256 at rest and TLS 1.2 or higher in transit.,Non-functional,Must,Information Security
+REQ-009,The system shall verify the applicant's Emirates ID with the government identity service before the application is submitted.,Functional,Must,Compliance
+REQ-010,The system shall lock the applicant's account after 5 failed login attempts.,Functional,Must,Information Security
+REQ-011,Credit score thresholds for automatic approval are TBD.,Business rule,Must,Risk
+REQ-012,"The loan officer shall be able to approve or reject an application, add a comment and request additional documents.",Functional,Must,Operations
+REQ-013,The system shall send an SMS and an email to the applicant when the application status changes.,Functional,Should,Digital Channels
+REQ-014,"The system shall support various document formats, etc.",Functional,Should,Operations
+REQ-015,"The system shall accept PDF, JPG and PNG documents up to 10 MB each.",Functional,Must,Operations
+REQ-016,"If possible, the system shall pre-fill the employer name from the applicant's previous applications.",Functional,Could,Digital Channels
+REQ-017,"The system shall be available 99.5% of the time each calendar month, excluding planned maintenance announced 48 hours in advance.",Non-functional,Must,IT Operations
+REQ-018,The system must be highly reliable.,Non-functional,Must,IT Operations
+REQ-019,The system shall calculate the debt burden ratio as total monthly debt payments divided by monthly income.,Business rule,Must,Risk
+REQ-020,The system shall reject applications where the debt burden ratio exceeds 50%.,Business rule,Must,Risk
+REQ-021,The system shall reject applications where the debt burden ratio exceeds 40%.,Business rule,Must,Retail Lending
+REQ-022,The applicant shall be able to save a draft application and resume it within 30 days.,Functional,Should,Digital Channels
+REQ-023,The system shall allow applicants to save a draft application and resume it within 30 days of starting.,Functional,Should,Retail Lending
+REQ-024,Notifications shall be sent in a timely manner.,Functional,Should,Digital Channels
+REQ-025,The system shall display a green Submit button at the bottom of the form.,Functional,Could,Digital Channels
+REQ-026,The system shall always validate mandatory fields before submission.,Functional,Must,Digital Channels
+REQ-027,The system shall generate a loan offer letter in PDF within 1 minute of approval.,Functional,Must,Operations
+REQ-028,The applicant may download the offer letter.,Functional,Should,Digital Channels
+REQ-029,"The system shall keep an audit log of every status change with user, timestamp, old status and new status for 7 years.",Non-functional,Must,Compliance
+REQ-030,"The system shall integrate with the core banking system to create the loan account and disburse the funds to the applicant's account, and shall notify the applicant by SMS, and shall update the CRM record, and shall generate the welcome pack.",Functional,Must,Operations
+REQ-031,"The system shall support up to 2,000 concurrent applicants with a median page load under 1.5 seconds.",Non-functional,Must,IT Operations
+REQ-032,The system shall meet WCAG 2.1 AA accessibility guidelines on all pages.,Non-functional,Should,Digital Channels
+REQ-033,The system shall mask all but the last 4 digits of the Emirates ID on screens and in exports.,Non-functional,Must,Compliance
+REQ-034,The dashboard shall show relevant metrics to managers in real time.,Functional,Should,Operations
+REQ-035,The system shall send a reminder to applicants who have not uploaded all required documents within 3 days of starting an application.,Functional,Should,Operations
+REQ-036,The system shall calculate the applicant's maximum loan amount and display it on the eligibility screen and send it by email.,Functional,Should,Retail Lending
+REQ-037,Rejected applicants should receive the reason for rejection.,Functional,Must,Compliance
+REQ-038,The system shall prevent an applicant from having more than 1 open application at a time.,Business rule,Must,Risk
+REQ-039,Interest rates shall be configurable by the product team without a code release.,Functional,Should,Retail Lending
+REQ-040,The system shall export the daily applications report to Excel and/or CSV at 07:00 every working day.,Functional,Could,Operations
+REQ-041,Fraud checks shall be performed as required.,Non-functional,Must,Fraud
+REQ-042,The system shall never approve an application automatically when the fraud score is above 700.,Business rule,Must,Fraud
